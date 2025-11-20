@@ -1,0 +1,67 @@
+    body {
+      background-color: rgb(34, 34, 34);
+      font-family: Arial, Helvetica, sans-serif;
+      max-width: 700px;
+      margin: auto;
+      padding: 20px;
+      color: #fff;
+    }
+    input, textarea {
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 8px;
+      background-color: rgb(80, 80, 80);
+      border: none;
+      border-radius: 0.3rem;
+    }
+    button {
+      background-color: rgb(0, 197, 26);
+      padding: 10px 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 0.3rem;
+    }
+    #listaFilmes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;         /* espaçamento entre cards */
+    padding: 1rem;
+}
+.filme {
+    background-color: rgb(88, 88, 88);
+    height: 16rem;
+    width: 11rem;
+    border-radius: 0.6rem;
+    overflow: hidden; /* garante canto arredondado na imagem */
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.card {
+    width: 200px;
+    height: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    padding: 10px;
+    margin: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* esconde a imagem original */
+.card img {
+    display: none;
+}
+
+.card button{
+    background-color: rgb(231, 0, 0);
+    border: none;
+    border-radius: 0.1rem;
+
+}

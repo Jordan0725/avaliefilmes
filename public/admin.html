@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="admin.css">
+  <title>Painel Admin - Filmes</title>
+
+</head>
+<body>
+
+  <h1>Painel Admin - Filmes</h1>
+
+  <h2>Adicionar Filme</h2>
+  <form id="formNovoFilme">
+    <input type="text" id="titulo" placeholder="Título" required>
+    <textarea id="sinopse" placeholder="Sinopse" required></textarea>
+    <label for="poster">URL da imagem:</label>
+    <input type="url" id="poster" placeholder="Cole aqui a URL da imagem" required>
+    <button type="submit">Salvar</button>
+  </form>
+
+  <h2>Filmes cadastrados</h2>
+  <!-- <div id="listaFilmes"></div> -->
+
+  <script src="script.js"></script>
+
+</body>
+</html>

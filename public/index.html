@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <button class="admin_button" data-page="admin" onclick="window.location.href='http://localhost:3000/admin.html'">
+            <h3>avaliefilmes.com</h3>
+        </button>
+    </header>
+
+    <div class="title"><h1>| Filmes</h1></div>
+
+    <div class="filmes_container"> 
+        <div class="filme" id="um" onclick="abrirModal1()"></div>
+        <div class="filme" id="dois" onclick="abrirModal2()"></div>
+        <div class="filme" id="tres" onclick="abrirModal3()"></div>
+        <div class="filme" id="quatro" onclick="abrirModal4()"></div>
+        <div class="filme" id="cinco" onclick="abrirModal5()"></div>
+        <!-- <div id="listaFilme"></div> -->
+    </div>
+
+    <div id="meuModal1" class="modal-bg" onclick="fecharModalFundo(event)">
+<div class="modal-box">
+  <span class="close-btn" onclick="fecharModal()">&times;</span>
+  <div class="review-container">
+    <!-- LADO ESQUERDO - IMAGEM DO FILME -->
+    <div class="review-image">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy4Cbmhp8278lydXbIWtLzucWIDqEnx1jaGA&s" alt="Poster do Filme">
+    </div>
+    <!-- LADO DIREITO - AVALIAÇÃO -->
+    <div class="review-content">
+      <h2>Avalie este filme</h2>
+      <!-- ESTRELAS -->
+      <div class="star-rating">
+        <span>★</span>
+        <span>★</span>
+        <span>★</span>
+        <span>★</span>
+        <span>★</span>
+      </div>
+      <!-- CAMPO DE TEXTO -->
+      <textarea placeholder="Escreva um comentário..." class="review-text"></textarea>
+      <!-- BOTÃO -->
+      <button class="send-review-btn">Enviar Avaliação</button>
+
+      <p>Um ex-soldado ganha poderes de cura após um experimento cruel e busca vingança contra quem arruinou sua vida. Com humor ácido e ação caótica, ele quebra a quarta parede enquanto enfrenta seus inimigos.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+ <div id="meuModal2" class="modal-bg" onclick="fecharModalFundo(event)">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle2">
+    <button class="close-btn" aria-label="Fechar modal">&times;</button>
+
+    <div class="review-container">
+      <div class="review-image">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNjVkTwTcer1YwI7dnU86Evv6JTv1eA1qU4Q&s" alt="Poster do Filme">
+      </div>
+
+      <div class="review-content">
+        <h2 id="modalTitle2">Avalie este filme</h2>
+
+        <div class="star-rating">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+
+        <textarea placeholder="Escreva um comentário..." class="review-text"></textarea>
+
+        <button class="send-review-btn">Enviar Avaliação</button>
+
+        <p>Heróis como Homem de Ferro, Capitão América e Thor se unem para impedir que Loki e seu exército alienígena conquistem a Terra. A equipe precisa superar diferenças para salvar o mundo.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="meuModal3" class="modal-bg" onclick="fecharModalFundo(event)">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle3">
+    <button class="close-btn" aria-label="Fechar modal">&times;</button>
+
+    <div class="review-container">
+      <div class="review-image">
+        <img src="https://www.europanet.com.br/posteres-filmes-series/img/capas/107166.jpg" alt="Poster do Filme">
+      </div>
+
+      <div class="review-content">
+        <h2 id="modalTitle3">Avalie este filme</h2>
+
+        <div class="star-rating">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+
+        <textarea placeholder="Escreva um comentário..." class="review-text"></textarea>
+
+        <button class="send-review-btn">Enviar Avaliação</button>
+
+        <p>No mundo de Pandora, um ex-fuzileiro paraplégico se infiltra entre o povo Na’vi, mas acaba dividindo sua lealdade. O conflito cresce entre exploração humana e a defesa do planeta.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+ <div id="meuModal4" class="modal-bg" onclick="fecharModalFundo(event)">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle4">
+    <button class="close-btn" aria-label="Fechar modal">&times;</button>
+
+    <div class="review-container">
+      <div class="review-image">
+        <img src="https://paramountpictures.com.br/images/movies/cover-f05fea67ec179dae7585eea1f02677b7.jpg" alt="Poster do Filme">
+      </div>
+
+      <div class="review-content">
+        <h2 id="modalTitle4">Avalie este filme</h2>
+
+        <div class="star-rating">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+
+        <textarea placeholder="Escreva um comentário..." class="review-text"></textarea>
+
+        <button class="send-review-btn">Enviar Avaliação</button>
+        <p>Sam e Tara tentam recomeçar a vida em Nova York, mas um novo Ghostface surge. A violência se intensifica enquanto antigas e novas vítimas correm para sobreviver.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="meuModal5" class="modal-bg" onclick="fecharModalFundo(event)">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle5">
+    <button class="close-btn" aria-label="Fechar modal">&times;</button>
+
+    <div class="review-container">
+      <div class="review-image">
+        <img src="https://live.staticflickr.com/7174/6485851685_5ba8072e9e_z.jpg" alt="Poster do Filme">
+      </div>
+
+      <div class="review-content">
+        <h2 id="modalTitle5">Avalie este filme</h2>
+
+        <div class="star-rating">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+
+        <textarea placeholder="Escreva um comentário..." class="review-text"></textarea>
+
+        <button class="send-review-btn">Enviar Avaliação</button>
+
+        <p>Um estranho com amnésia chega a uma cidade do Velho Oeste e descobre que alienígenas estão sequestrando moradores. Cowboys e nativos unem forças para enfrentar a ameaça extraterrestre.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
